@@ -1,0 +1,151 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #080b12;
+  color: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+header, nav {
+  background: #10131d;
+}
+
+section {
+  padding: 85px 0;
+}
+
+h1, h2, h3 {
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: clamp(38px, 6vw, 68px);
+}
+
+h2 {
+  font-size: clamp(28px, 4vw, 42px);
+  margin-bottom: 20px;
+}
+
+p {
+  color: #9ba2b1;
+  line-height: 1.7;
+}
+
+button, .btn {
+  background: linear-gradient(135deg, #b79aff, #7654e8);
+  color: #080b12;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 8px;
+  font-weight: bold;
+  display: inline-block;
+  transition: 0.3s;
+}
+
+button:hover, .btn:hover {
+  transform: translateY(-3px);
+  opacity: 0.9;
+}
+
+.servicecard {
+  background: #10131d;
+  border: 1px solid #252b3a;
+  padding: 28px;
+  border-radius: 14px;
+  transition: 0.3s;
+}
+
+.servicecard:hover {
+  border-color: #b79aff;
+  transform: translateY(-5px);
+}
+
+.servicecard h3 {
+  color: #ffffff;
+  margin-bottom: 12px;
+}
+
+.servicecard p,
+.whygrid p {
+  color: #9ba2b1;
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+.servicecard a {
+  color: #b79aff;
+  font-size: 13px;
+}
+
+.why {
+  background: #10131d;
+}
+
+.whygrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 45px;
+}
+
+.whygrid b {
+  color: #b79aff;
+  font-size: 28px;
+}
+
+.contact {
+  text-align: center;
+  background: radial-gradient(
+    ellipse at center,
+    #282044,
+    #080b12 70%
+  );
+}
+
+footer {
+  background: #10131d;
+  padding: 30px 5%;
+  text-align: center;
+  color: #9ba2b1;
+}
+
+@media (max-width: 768px) {
+  section {
+    padding: 60px 0;
+  }
+
+  .whygrid {
+    grid-template-columns: 1fr;
+  }
+
+  .container {
+    width: 92%;
+  }
+}
